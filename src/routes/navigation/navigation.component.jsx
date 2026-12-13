@@ -1,7 +1,7 @@
 import { Fragment, useContext } from 'react';
 import { SignOutUser } from './../../utils/firebase/firebase.utils';
 import { Outlet, Link } from 'react-router-dom';
-import { UserContext } from './../../contexts/contexts.component';
+import { UserContext } from './../../contexts/user.context';
 
 import { ReactComponent as CrwnLogo } from '../../assets/crown.svg';
 

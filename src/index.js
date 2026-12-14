@@ -5,6 +5,7 @@ import App from './App';
 import { BrowserRouter } from 'react-router-dom';
 import { UserProvider } from './contexts/user.context';
 import { ProductsProvider } from './contexts/products.context';
+import { DropDownProvider } from './contexts/cart-dropdown.context';
 const rootElement = document.getElementById('root');
 
 render(
@@ -12,7 +13,9 @@ render(
     <BrowserRouter>
       <UserProvider>
         <ProductsProvider>
-          <App />
+          <DropDownProvider>
+            <App />
+          </DropDownProvider>
         </ProductsProvider>
       </UserProvider>
     </BrowserRouter>
